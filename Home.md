@@ -1,18 +1,11 @@
 wiki! 
 https://github.com/RealRick/realrick.github.io/wiki
 
-<<<<<<< HEAD
-[Start Wiki.md](Start Wiki.md)
 
 
-[Start Wiki.md](wiki/Start-Wiki)
+[4.md](wiki/4) wiki/4
 
-[4.md](wiki/4)
 
-[3.md](3.md)
-
-[3.md](3)
-=======
 [second](wiki/second) wiki/second
 
 [second](wiki/second.md) wiki/second.md
