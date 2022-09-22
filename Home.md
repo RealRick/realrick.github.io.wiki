@@ -1,16 +1,16 @@
 wiki!
 
-[Start Wiki.md](StartWiki.md)
+[Start Wiki.md](startwiki.md)
 
-[Start Wiki.md](/StartWiki.md)
+[Start Wiki.md](/startwiki.md)
 
-[Start Wiki.md](./StartWiki.md)
+[Start Wiki.md](./startwiki.md)
 
-[Start Wiki.md](wiki/StartWiki.md)
+[Start Wiki.md](wiki/startwiki.md)
 
-[Start Wiki.md](StartWiki.md)
+[Start Wiki.md](startWiki.md)
 
 
-[Start Wiki.md](https://github.com/RealRick/realrick.github.io/wiki/Start-Wiki)
+[Start Wiki.md](https://github.com/RealRick/realrick.github.io/wiki/StartWiki)
 
 
