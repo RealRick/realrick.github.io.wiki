@@ -1,6 +1,6 @@
 wiki! 
 https://github.com/RealRick/realrick.github.io/wiki
-[second](/second) /second
+[second](wiki/second) wiki/second
 [second](/second.md) /second.md
 
 [second](./second.md)./second.md
