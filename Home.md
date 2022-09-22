@@ -3,4 +3,4 @@ wiki!
 [Start Wiki.md](Start Wiki.md)
 
 
-[Start Wiki.md](wiki/Start20%Wiki)
+[Start Wiki.md](wiki/Start%20Wiki)
