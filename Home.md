@@ -9,4 +9,4 @@ wiki!
 
 [3.md](3.md)
 
-[3.md](wiki/3)
+[3.md](wiki/3.md)
