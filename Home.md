@@ -1,12 +1,12 @@
 wiki!
 
-[Start Wiki.md](startwiki.md)
+[Start Wiki.md](#startwiki.md)
 
 [Start Wiki.md](/startwiki.md)
 
-[Start Wiki.md](./startwiki.md)
+[Start Wiki.md](#./startwiki.md)
 
-[Start Wiki.md](wiki/startwiki.md)
+[Start Wiki.md](#wiki/startwiki.md)
 
 [Start Wiki.md](startWiki.md)
 
