@@ -1,6 +1,6 @@
 wiki! 
-
-
+https://github.com/RealRick/realrick.github.io/wiki
+[second](/second) /second
 [second](/second.md) /second.md
 
 [second](./second.md)./second.md
@@ -21,4 +21,4 @@ wiki!
 
 [Start Wiki.md](https://github.com/RealRick/realrick.github.io/wiki/StartWiki)
 
-
+https://github.com/RealRick/realrick.github.io/wiki
