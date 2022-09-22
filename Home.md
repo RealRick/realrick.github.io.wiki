@@ -1,7 +1,12 @@
 wiki! 
 
 
-[second](second.md)
+[second](/second.md) /second.md
+
+[second](./second.md)./second.md
+
+[second](wiki/second.md) wiki/second.md
+
 
 [Start Wiki.md](#startwiki.md)
 
