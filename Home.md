@@ -1,4 +1,4 @@
-wiki!
+wiki! [second](second.md)
 
 [Start Wiki.md](#startwiki.md)
 
